@@ -8,34 +8,29 @@
     <meta name="description"
         content="Jean Paul Quitian — Ingeniero de Software (Backend y AI Engineering). Agentes, MCP, RAG, APIs y cloud.">
     <link rel="canonical" href="https://jeanp-quitian.vercel.app/">
-    <link rel="alternate" hreflang="es" href="https://jeanp-quitian.vercel.app/">
-    <link rel="alternate" hreflang="en" href="https://jeanp-quitian.vercel.app/en/">
+    <link rel="alternate" hreflang="es"       href="https://jeanp-quitian.vercel.app/">
+    <link rel="alternate" hreflang="en"       href="https://jeanp-quitian.vercel.app/en/">
     <link rel="alternate" hreflang="x-default" href="https://jeanp-quitian.vercel.app/">
-    <meta property="og:title" content="Jean Paul Quitian | Ingeniero de Software">
-    <meta property="og:description"
-        content="Ingeniero de Software enfocado en backend, agentes de IA, workflows y automatización con LLMs.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jeanp-quitian.vercel.app/">
-    <meta property="og:locale" content="es_CO">
+    <meta property="og:title"           content="Jean Paul Quitian | Ingeniero de Software">
+    <meta property="og:description"     content="Ingeniero de Software enfocado en backend, agentes de IA, workflows y automatización con LLMs.">
+    <meta property="og:type"            content="website">
+    <meta property="og:url"             content="https://jeanp-quitian.vercel.app/">
+    <meta property="og:locale"          content="es_CO">
     <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:image" content="https://jeanp-quitian.vercel.app/components/img/og-image-es.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Jean Paul Quitian, ingeniero de software.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Jean Paul Quitian | Ingeniero de Software">
-    <meta name="twitter:description"
-        content="Ingeniero de Software enfocado en backend, agentes de IA, workflows y automatización con LLMs.">
-    <meta name="twitter:image" content="https://jeanp-quitian.vercel.app/components/img/og-image-es.png">
+    <meta property="og:image"           content="https://jeanp-quitian.vercel.app/components/img/og-image-es.png">
+    <meta property="og:image:width"     content="1200">
+    <meta property="og:image:height"    content="630">
+    <meta property="og:image:alt"       content="Jean Paul Quitian, ingeniero de software.">
+    <meta name="twitter:card"           content="summary_large_image">
+    <meta name="twitter:image"          content="https://jeanp-quitian.vercel.app/components/img/og-image-es.png">
     <meta name="theme-color" content="#EDF1F6" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0C1424" media="(prefers-color-scheme: dark)">
-    <link rel="icon" href="/components/img/favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="/components/img/logo-jp-32.png" sizes="32x32" type="image/png">
+    <link rel="icon"             href="/components/img/favicon.svg"    type="image/svg+xml">
+    <link rel="icon"             href="/components/img/logo-jp-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="/components/img/logo-jp-180.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
     <link rel="stylesheet" href="/styles/style.css">
     <script type="application/ld+json">
     {
@@ -45,291 +40,492 @@
         "jobTitle": "Ingeniero de Software",
         "url": "https://jeanp-quitian.vercel.app/",
         "email": "mailto:j.guillen.0612@gmail.com",
-        "sameAs": [
-            "https://www.linkedin.com/in/jean-paul-12qg/",
-            "https://github.com/Jean-Paul-12"
-        ],
-        "knowsLanguage": ["es", "en"],
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Bogotá",
-            "addressCountry": "CO"
-        }
+        "sameAs": ["https://www.linkedin.com/in/jeanpaul-qg/", "https://github.com/Jean-Paul-12"],
+        "knowsLanguage": ["es","en"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" }
     }
     </script>
 </head>
 
 <body>
-    <a class="skip" href="#inicio">Saltar al contenido</a>
-    <div class="lang-banner" id="lang-banner" hidden>
-        <div class="lang-banner__inner">
-            <p>Esta página también está en inglés. <a href="/en/" hreflang="en" lang="en" data-set-lang="en">Read in English</a></p>
-            <button type="button" data-dismiss-lang>Cerrar</button>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+
+<div class="lang-banner" id="lang-banner" hidden>
+    <div class="lang-banner__inner">
+        <p>Esta página también está en inglés. <a href="/en/" hreflang="en" lang="en" data-set-lang="en">Read in English</a></p>
+        <button type="button" data-dismiss-lang aria-label="Cerrar aviso de idioma">✕</button>
+    </div>
+</div>
+
+<header class="site-header">
+    <div class="site-header__bar">
+        <a class="brand" href="#inicio" aria-label="Inicio — Jean Paul Quitian">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false">
+                <g stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M62 24V88A16 16 0 0 1 46 104H42"/>
+                    <path d="M62 24H80A20 20 0 0 1 80 64H62"/>
+                </g>
+                <circle cx="30" cy="104" r="7.5" fill="var(--girasol)"/>
+            </svg>
+            Jean Paul Quitian
+        </a>
+        <nav class="nav" id="site-nav" aria-label="Secciones">
+            <a href="#experiencia">Experiencia</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="lang" aria-label="Seleccionar idioma">
+            <span aria-current="true" lang="es">ES</span>
+            <span aria-hidden="true">|</span>
+            <a href="/en/" hreflang="en" lang="en" data-lang-alt="/en/" data-set-lang="en">EN</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+    </div>
+</header>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+        <div>
+            <p class="availability">
+                <span class="availability__dot" aria-hidden="true"></span>
+                Disponible · Bogotá, CO
+            </p>
+            <h1 id="hero-title">Jean Paul Quitian</h1>
+            <p class="hero__pitch prose">Ingeniero de Software en backend e IA: agentes, MCP, RAG y APIs que llevan automatización real a producción.</p>
+            <div class="actions">
+                <a class="btn btn--primary" href="#contacto">Hablemos</a>
+                <a class="btn btn--secondary" href="#proyectos">Ver proyectos</a>
+            </div>
+            <div class="hero__quick">
+                <a class="btn btn--ghost" href="/components/cv/cv-jean-paul-quitian-es.pdf" download="Jean-Paul-Quitian-CV-ES.pdf" type="application/pdf">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Descargar CV
+                </a>
+                <a class="btn btn--ghost" href="https://github.com/Jean-Paul-12" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.82-.258.82-.577v-2.17c-3.338.726-4.042-1.415-4.042-1.415-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 6.803c1.02.005 2.047.137 3.006.402 2.29-1.552 3.296-1.23 3.296-1.23.654 1.652.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.577C20.565 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    GitHub
+                </a>
+                <a class="btn btn--ghost" href="https://www.linkedin.com/in/jeanpaul-qg/" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    LinkedIn
+                </a>
+            </div>
+            <div class="hero__stats" aria-label="Resumen profesional">
+                <span><strong>4+ años</strong> de experiencia</span>
+                <span><strong>Python</strong> · FastAPI · Django</span>
+                <span><strong>AWS</strong> · Azure · Cloud</span>
+            </div>
+        </div>
+
+        <aside class="session-wrap" aria-label="Sesión de un agente IA">
+            <div class="session">
+                <div class="session__bar">
+                    <div class="session__bar-dots" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="session__bar-title">agent.session</span>
+                    <span class="session__bar-status">
+                        <span class="session__bar-status-dot" aria-hidden="true"></span>
+                        running
+                    </span>
+                </div>
+                <div class="session__body">
+                    <pre class="session__log" id="agent-log" aria-label="Traza de ejecución del agente"></pre>
+                </div>
+                <span class="session__cursor-line" id="agent-cursor-line" aria-hidden="true">&gt; </span>
+            </div>
+        </aside>
+    </div>
+</section>
+
+<!-- ===================== SOBRE MÍ ===================== -->
+<section id="sobre-mi" aria-labelledby="about-title">
+    <div class="wrap about__grid">
+        <div>
+            <h2 id="about-title">Sobre mí</h2>
+            <p class="prose" style="margin-top:1.25rem">Ingeniero de Software con 4+ años de experiencia construyendo soluciones backend, principalmente con Python y frameworks como FastAPI y Django, creando microservicios y servicios cloud en AWS y Azure. Experiencia en el diseño e implementación de soluciones agénticas: agentes y workflows de IA, IA generativa, RAG, LLM y MCP. Enfocado en la automatización de procesos, la integración de modelos de lenguaje en sistemas productivos y las buenas prácticas de arquitectura backend.</p>
+        </div>
+        <div class="about__meta">
+            <div class="about__quick">
+                <dl>
+                    <dt>Ubicación</dt>
+                    <dd>Bogotá, Colombia</dd>
+                    <dt>Enfoque</dt>
+                    <dd>Backend · AI Engineering</dd>
+                    <dt>Disponibilidad</dt>
+                    <dd>Disponible</dd>
+                </dl>
+            </div>
+            <ul class="languages" aria-label="Idiomas">
+                <li>
+                    <strong>Español</strong>
+                    <span class="lang-level">Nativo</span>
+                </li>
+                <li>
+                    <strong>Inglés</strong>
+                    <span class="lang-level">B1 (lectura técnica)</span>
+                </li>
+            </ul>
         </div>
     </div>
-    <header class="site-header">
-        <div class="site-header__bar">
-            <a class="brand" href="#inicio">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-hidden="true" focusable="false">
-                    <g stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M62 24V88A16 16 0 0 1 46 104H42"/>
-                        <path d="M62 24H80A20 20 0 0 1 80 64H62"/>
-                    </g>
-                    <circle cx="30" cy="104" r="7.5" fill="var(--girasol)"/>
-                </svg>
-                Jean Paul Quitian
-            </a>
-            <nav class="nav" id="site-nav" aria-label="Secciones">
-                <a href="#experiencia">Experiencia</a>
-                <a href="#proyectos">Proyectos</a>
-                <a href="#habilidades">Habilidades</a>
-                <a href="#contacto">Contacto</a>
-            </nav>
-            <div class="lang" aria-label="Idioma">
-                <span aria-current="true" lang="es">ES</span>
-                <span aria-hidden="true">|</span>
-                <a href="/en/" hreflang="en" lang="en" data-lang-alt="/en/" data-set-lang="en">EN</a>
-            </div>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</section>
+
+<!-- ===================== EXPERIENCIA ===================== -->
+<section id="experiencia" aria-labelledby="exp-title">
+    <div class="wrap">
+        <h2 id="exp-title">Experiencia</h2>
+        <ol class="timeline" aria-label="Historial de empleo">
+
+            <li class="timeline__item">
+                <div class="timeline__node timeline__node--active" aria-hidden="true"></div>
+                <span class="timeline__period">Ago 2025 — Actual</span>
+                <div class="timeline__company">GeoPark</div>
+                <div class="timeline__roles">
+                    <div>
+                        <div class="timeline__role-title">AI Automation</div>
+                        <span class="timeline__role-period">Ago 2025 — Actual</span>
+                        <ul class="timeline__bullets">
+                            <li>Diseño e implementación de automatizaciones con IA, integrando LLMs, RAG, MCP y agentes de IA en soluciones de producción.</li>
+                            <li>Integración de la API de OpenAI y Claude con backends en Python para acelerar flujos internos y reducir tareas manuales.</li>
+                            <li>Diseño de arquitecturas end-to-end (backend y frontend) para soluciones de automatización.</li>
+                        </ul>
+                        <div class="chips" aria-label="Tecnologías">
+                            <span class="chip">OpenAI API</span>
+                            <span class="chip">Claude</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">MCP</span>
+                            <span class="chip">RAG</span>
+                            <span class="chip">n8n</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="timeline__item">
+                <div class="timeline__node" aria-hidden="true"></div>
+                <span class="timeline__period">Ago 2023 — Ago 2025</span>
+                <div class="timeline__company">Periferia IT Group</div>
+                <div class="timeline__roles">
+                    <div>
+                        <div class="timeline__role-title">Desarrollador Python</div>
+                        <!-- TODO: confirmar mes de inicio 2024 -->
+                        <span class="timeline__role-period">2024 — Ago 2025</span>
+                        <ul class="timeline__bullets">
+                            <li>Desarrollo de APIs RESTful con Python, Django y FastAPI bajo arquitectura de microservicios.</li>
+                            <li>Implementación de módulos web y servicios con PostgreSQL en entornos ágiles con SCRUM y Git.</li>
+                        </ul>
+                        <div class="chips">
+                            <span class="chip">Django</span>
+                            <span class="chip">FastAPI</span>
+                            <span class="chip">REST API</span>
+                            <span class="chip">PostgreSQL</span>
+                            <span class="chip">Python</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="timeline__role-title">DevOps Jr.</div>
+                        <span class="timeline__role-period">Ago 2023 — Jun 2024</span>
+                        <ul class="timeline__bullets">
+                            <li>Automatización de procesos de desarrollo e implementación con Docker y pipelines CI/CD.</li>
+                            <li>Aplicación de prácticas DevSecOps integrando seguridad en entornos cloud en Azure.</li>
+                        </ul>
+                        <div class="chips">
+                            <span class="chip">Docker</span>
+                            <span class="chip">CI/CD</span>
+                            <span class="chip">Azure</span>
+                            <span class="chip">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li class="timeline__item">
+                <div class="timeline__node" aria-hidden="true"></div>
+                <span class="timeline__period">May 2022 — Dic 2022</span>
+                <div class="timeline__company">Serempre</div>
+                <div class="timeline__roles">
+                    <div>
+                        <div class="timeline__role-title">Desarrollador Frontend (prácticas)</div>
+                        <span class="timeline__role-period">May 2022 — Dic 2022</span>
+                        <ul class="timeline__bullets">
+                            <li>Desarrollo de interfaces web con React y JavaScript bajo arquitectura mobile first.</li>
+                            <li>Aplicación de principios de UI/UX en la construcción de componentes y vistas responsivas.</li>
+                        </ul>
+                        <div class="chips">
+                            <span class="chip">React</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+        </ol>
+    </div>
+</section>
+
+<!-- ===================== PROYECTOS ===================== -->
+<section id="proyectos" aria-labelledby="projects-title">
+    <div class="wrap">
+        <h2 id="projects-title">Proyectos</h2>
+        <p class="prose" style="margin-top:1rem">Demos en vivo y código abierto en <a href="https://github.com/Jean-Paul-12?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+        <div class="cases">
+
+            <article class="case">
+                <div class="case__body">
+                    <span class="case__kind">Full Stack · IA</span>
+                    <h3>BIA Agent Platform</h3>
+                    <p class="prose">Plataforma para crear, publicar y observar agentes con Agent Builder, chat, trazas y API Python. Permite construir flujos agénticos con herramientas, memoria y observabilidad.</p>
+                    <div class="chips" style="margin-top:0.75rem">
+                        <span class="chip">React</span>
+                        <span class="chip">TypeScript</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">Groq</span>
+                        <span class="chip">Tavily</span>
+                        <span class="chip">Vercel</span>
+                    </div>
+                    <div class="case__links">
+                        <a class="btn btn--primary" href="https://bia-agent-platform-web.vercel.app/" target="_blank" rel="noopener noreferrer">Demo</a>
+                        <a class="btn btn--secondary" href="https://github.com/Jean-Paul-12/bia-agent-platform-web" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="14" height="14"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.82-.258.82-.577v-2.17c-3.338.726-4.042-1.415-4.042-1.415-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 6.803c1.02.005 2.047.137 3.006.402 2.29-1.552 3.296-1.23 3.296-1.23.654 1.652.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.577C20.565 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                            Web
+                        </a>
+                        <a class="btn btn--secondary" href="https://github.com/Jean-Paul-12/bia-agent-platform-api" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="14" height="14"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.82-.258.82-.577v-2.17c-3.338.726-4.042-1.415-4.042-1.415-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 6.803c1.02.005 2.047.137 3.006.402 2.29-1.552 3.296-1.23 3.296-1.23.654 1.652.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.577C20.565 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                            API
+                        </a>
+                    </div>
+                </div>
+                <figure class="browser-frame" aria-label="Captura de BIA Agent Platform">
+                    <div class="browser-frame__bar">
+                        <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="browser-frame__url">bia-agent-platform-web.vercel.app</span>
+                    </div>
+                    <div class="browser-frame__img-wrap">
+                        <img src="/components/img/projects/bia-agent-platform.png" alt="Pantalla de inicio de BIA Agent Platform, mostrando el dashboard Resumen con sección de agentes y últimas ejecuciones." width="1440" height="900" loading="lazy">
+                    </div>
+                </figure>
+            </article>
+
+            <article class="case case--flip">
+                <div class="case__body">
+                    <span class="case__kind">Full Stack</span>
+                    <h3>Fleet Connection Advisor</h3>
+                    <p class="prose">Dashboard de inteligencia de inversión en flota según clima: KPIs, mapas interactivos, recomendaciones y API Flask con persistencia.</p>
+                    <div class="chips" style="margin-top:0.75rem">
+                        <span class="chip">React</span>
+                        <span class="chip">Flask</span>
+                        <span class="chip">Recharts</span>
+                        <span class="chip">Leaflet</span>
+                        <span class="chip">Vercel</span>
+                    </div>
+                    <div class="case__links">
+                        <a class="btn btn--primary" href="https://fleet-connection-advisor-view.vercel.app/" target="_blank" rel="noopener noreferrer">Demo</a>
+                        <a class="btn btn--secondary" href="https://github.com/Jean-Paul-12/Fleet_Connection_Advisor_View" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="14" height="14"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.82-.258.82-.577v-2.17c-3.338.726-4.042-1.415-4.042-1.415-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 6.803c1.02.005 2.047.137 3.006.402 2.29-1.552 3.296-1.23 3.296-1.23.654 1.652.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.577C20.565 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                            Frontend
+                        </a>
+                        <a class="btn btn--secondary" href="https://github.com/Jean-Paul-12/Fleet_Connection_Advisor" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="14" height="14"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.82-.258.82-.577v-2.17c-3.338.726-4.042-1.415-4.042-1.415-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.5 11.5 0 0 1 12 6.803c1.02.005 2.047.137 3.006.402 2.29-1.552 3.296-1.23 3.296-1.23.654 1.652.243 2.873.12 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .322.218.694.825.577C20.565 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                            Backend
+                        </a>
+                    </div>
+                </div>
+                <figure class="browser-frame" aria-label="Captura de Fleet Connection Advisor">
+                    <div class="browser-frame__bar">
+                        <div class="browser-frame__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                        <span class="browser-frame__url">fleet-connection-advisor-view.vercel.app</span>
+                    </div>
+                    <div class="browser-frame__img-wrap">
+                        <img src="/components/img/projects/fleet-advisor.png" alt="Pantalla principal de Fleet Connection Advisor con el buscador de ciudad y la vista de inteligencia de inversión en flota." width="1440" height="900" loading="lazy">
+                    </div>
+                </figure>
+            </article>
+
         </div>
-    </header>
+    </div>
+</section>
 
-    <main>
-        <section class="hero" id="inicio" aria-labelledby="hero-title">
-            <div class="wrap hero__grid">
-                <div>
-                    <p class="availability"><span class="availability__dot" aria-hidden="true"></span> Disponible · Bogotá, CO</p>
-                    <h1 id="hero-title">Jean Paul Quitian</h1>
-                    <p class="hero__pitch prose">Ingeniero de Software en backend e IA: agentes, MCP, RAG y APIs que llevan automatización real a producción.</p>
-                    <div class="actions">
-                        <a class="btn btn--primary" href="#contacto">Hablemos</a>
-                        <a class="btn btn--secondary" href="#proyectos">Ver proyectos</a>
-                    </div>
-                    <div class="text-links">
-                        <a href="/components/cv/cv-jean-paul-quitian-es.pdf" download="Jean-Paul-Quitian-CV-ES.pdf" type="application/pdf">Descargar CV</a>
-                        <a href="https://github.com/Jean-Paul-12" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://www.linkedin.com/in/jean-paul-12qg/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    </div>
+<!-- ===================== HABILIDADES ===================== -->
+<section id="habilidades" aria-labelledby="skills-title">
+    <div class="wrap">
+        <h2 id="skills-title">Habilidades</h2>
+        <div class="skills-bento">
+
+            <div class="skill-block skill-block--large" aria-label="IA y Automatización">
+                <h3>IA &amp; Automatización</h3>
+                <div class="chip-cloud">
+                    <span class="chip">Agentic AI</span>
+                    <span class="chip">OpenAI API</span>
+                    <span class="chip">Anthropic Claude</span>
+                    <span class="chip">GPT</span>
+                    <span class="chip">LLM</span>
+                    <span class="chip">RAG</span>
+                    <span class="chip">MCP</span>
+                    <span class="chip">A2A</span>
+                    <span class="chip">NLP</span>
+                    <span class="chip">AI Workflows</span>
+                    <span class="chip">n8n</span>
+                    <span class="chip">AI SDK</span>
+                    <span class="chip">Cursor</span>
+                    <span class="chip">Codex</span>
                 </div>
-                <aside class="session" aria-label="Sesión de un agente">
-                    <p class="session__label">agent.session</p>
-                    <pre class="session__log" id="agent-log">task.receive  "triage inbound request"
-tool.call     search.docs
-rag.query     index=knowledge
-agent.reply   status=ready</pre>
-                </aside>
             </div>
-        </section>
 
-        <section id="sobre-mi" aria-labelledby="about-title">
-            <div class="wrap about__grid">
-                <div>
-                    <h2 id="about-title">Sobre mí</h2>
-                    <p class="prose section-lead">Ingeniero de Software enfocado en Backend y AI Engineering. Experiencia con Python, APIs REST, agentes de IA, MCP, tools, RAG y automatización de workflows. Desarrollo e integración de soluciones basadas en modelos de IA con buenas prácticas y arquitecturas backend. Interesado en Backend, AI Automation y Cloud.</p>
+            <div class="skill-block skill-block--be" aria-label="Backend y APIs">
+                <h3>Backend &amp; APIs</h3>
+                <div class="chip-cloud">
+                    <span class="chip">Python</span>
+                    <span class="chip">FastAPI</span>
+                    <span class="chip">Django</span>
+                    <span class="chip">Pandas</span>
+                    <span class="chip">REST APIs</span>
+                    <span class="chip">Microservicios</span>
+                    <span class="chip">PostgreSQL</span>
+                    <span class="chip">MySQL</span>
                 </div>
-                <ul class="languages">
-                    <li><strong>Español</strong> <span>Nativo</span></li>
-                    <li><strong>Inglés</strong> <span>B1 (lectura técnica)</span></li>
+            </div>
+
+            <div class="skill-block skill-block--cloud" aria-label="Cloud">
+                <h3>Cloud</h3>
+                <div class="cloud-platform">
+                    <strong>AWS</strong>
+                    <span class="cloud-services">S3 · Lambda · API Gateway · EC2 · CloudWatch · DynamoDB</span>
+                </div>
+                <div class="cloud-platform">
+                    <strong>Azure</strong>
+                    <span class="cloud-services">Container Apps · App Service · API Management · Storage Account · Functions · Web App · DevOps</span>
+                </div>
+                <div class="cloud-platform">
+                    <strong>Vercel</strong>
+                </div>
+            </div>
+
+            <div class="skill-block skill-block--devops" aria-label="DevOps">
+                <h3>DevOps</h3>
+                <div class="chip-cloud">
+                    <span class="chip">Docker</span>
+                    <span class="chip">CI/CD</span>
+                    <span class="chip">GitHub</span>
+                    <span class="chip">IaC</span>
+                    <span class="chip">DevSecOps</span>
+                </div>
+            </div>
+
+            <div class="skill-block skill-block--fe" aria-label="Frontend">
+                <h3>Frontend</h3>
+                <div class="chip-cloud">
+                    <span class="chip">React</span>
+                    <span class="chip">TypeScript</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">HTML</span>
+                    <span class="chip">CSS</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================== EDUCACIÓN ===================== -->
+<section id="educacion" aria-labelledby="edu-title">
+    <div class="wrap">
+        <h2 id="edu-title">Educación</h2>
+        <div class="edu-grid">
+
+            <div>
+                <h3>Formación</h3>
+                <ul class="edu-timeline">
+                    <li>
+                        <strong>Ingeniería de Software</strong>
+                        <span>Politécnico Grancolombiano</span>
+                        <span>2023 — 2026</span>
+                        <!-- TODO: confirmar estado de la carrera -->
+                        <span class="badge badge--active">En curso</span>
+                    </li>
+                    <li>
+                        <strong>Análisis y Desarrollo de Sistemas de Información</strong>
+                        <span>SENA</span>
+                        <span>2020 — 2022</span>
+                        <span class="badge">Culminado</span>
+                    </li>
                 </ul>
             </div>
-        </section>
 
-        <section id="experiencia" aria-labelledby="exp-title">
-            <div class="wrap">
-                <h2 id="exp-title">Experiencia</h2>
-                <ol class="timeline">
-                    <li>
-                        <div>
-                            <time datetime="2025">2025 — Actual</time>
-                            <span class="org">GeoPark</span>
-                        </div>
-                        <div>
-                            <h3 class="role">AI Automation</h3>
-                            <p class="prose">Diseño e implemento automatizaciones con IA, integrando OpenAI vía API con backends en Python para reducir tareas manuales y acelerar flujos internos.</p>
-                            <p class="stack">OpenAI, Python, n8n</p>
-                        </div>
-                    </li>
-                    <li>
-                        <div>
-                            <time datetime="2024">2024 — 2025</time>
-                            <span class="org">Periferia IT Group</span>
-                        </div>
-                        <div>
-                            <h3 class="role">Desarrollador Python</h3>
-                            <p class="prose">Backend con Python y Django, APIs RESTful, bases de datos relacionales, Git y SCRUM.</p>
-                            <p class="stack">Django, REST API, PostgreSQL</p>
-                        </div>
-                    </li>
-                    <li>
-                        <div>
-                            <time datetime="2023">2023 — 2024</time>
-                            <span class="org">Periferia IT Group</span>
-                        </div>
-                        <div>
-                            <h3 class="role">DevOps Jr.</h3>
-                            <p class="prose">Automatización con Docker, DevSecOps, pipelines CI/CD y entornos en Azure.</p>
-                            <p class="stack">Docker, CI/CD, Azure</p>
-                        </div>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <section id="proyectos" aria-labelledby="projects-title">
-            <div class="wrap">
-                <h2 id="projects-title">Proyectos</h2>
-                <p class="prose section-lead">Demos en vivo y código abierto en <a href="https://github.com/Jean-Paul-12?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-                <div class="cases">
-                    <article class="case">
-                        <div class="case__body">
-                            <p class="case__kind">Full stack, IA</p>
-                            <h3>BIA Agent Platform</h3>
-                            <p class="prose">Plataforma para crear, publicar y observar agentes con Agent Builder, chat, trazas y API Python. Stack React + TypeScript + Groq/Tavily.</p>
-                            <p class="stack">React, TypeScript, Python, LLM, Vercel</p>
-                            <div class="case__links">
-                                <a href="https://bia-agent-platform-web.vercel.app/" target="_blank" rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/Jean-Paul-12/bia-agent-platform-web" target="_blank" rel="noopener noreferrer">Web</a>
-                                <a href="https://github.com/Jean-Paul-12/bia-agent-platform-api" target="_blank" rel="noopener noreferrer">API</a>
-                            </div>
-                        </div>
-                        <figure class="case__media">
-                            <!-- TODO: captura real de BIA Agent Platform -->
-                            <figcaption>Vista previa pendiente</figcaption>
-                        </figure>
-                    </article>
-                    <article class="case case--flip">
-                        <div class="case__body">
-                            <p class="case__kind">Full Stack</p>
-                            <h3>Fleet Connection Advisor</h3>
-                            <p class="prose">Dashboard de inteligencia de inversión en flota según clima: KPIs, mapas, recomendaciones y API Flask con persistencia.</p>
-                            <p class="stack">React, Flask, Recharts, Leaflet, Vercel</p>
-                            <div class="case__links">
-                                <a href="https://fleet-connection-advisor-view.vercel.app/" target="_blank" rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/Jean-Paul-12/Fleet_Connection_Advisor_View" target="_blank" rel="noopener noreferrer">Frontend</a>
-                                <a href="https://github.com/Jean-Paul-12/Fleet_Connection_Advisor" target="_blank" rel="noopener noreferrer">Backend</a>
-                            </div>
-                        </div>
-                        <figure class="case__media">
-                            <!-- TODO: captura real de Fleet Connection Advisor -->
-                            <figcaption>Vista previa pendiente</figcaption>
-                        </figure>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="habilidades" aria-labelledby="skills-title">
-            <div class="wrap">
-                <h2 id="skills-title">Habilidades</h2>
-                <div class="skills">
-                    <div>
-                        <h3>Backend &amp; APIs</h3>
-                        <ul>
-                            <li>Python</li>
-                            <li>Django</li>
-                            <li>FastAPI</li>
-                            <li>REST APIs</li>
-                            <li>PostgreSQL</li>
-                            <li>MySQL</li>
-                        </ul>
+            <div>
+                <h3>Certificaciones</h3>
+                <div class="cert-cards">
+                    <div class="cert-card">
+                        <strong>PCEP — Programming Essentials in Python</strong>
+                        <span>Python Institute · 2024</span>
                     </div>
-                    <div>
-                        <h3>IA &amp; Automatización</h3>
-                        <ul>
-                            <li>Agentic AI</li>
-                            <li>OpenAI API</li>
-                            <li>Claude</li>
-                            <li>LLM, RAG</li>
-                            <li>MCP, A2A</li>
-                            <li>n8n</li>
-                        </ul>
+                    <div class="cert-card">
+                        <strong>Scrum Fundamentals Certified</strong>
+                        <span>SCRUMstudy · 2022</span>
                     </div>
-                    <div>
-                        <h3>DevOps &amp; Cloud</h3>
-                        <ul>
-                            <li>Docker</li>
-                            <li>CI/CD</li>
-                            <li>GitHub</li>
-                            <li>AWS</li>
-                            <li>Azure</li>
-                            <li>Vercel</li>
-                            <li>IaC</li>
-                        </ul>
+                    <div class="cert-card">
+                        <strong>Diplomado en Ciencias de la Computación</strong>
+                        <span>Politécnico Grancolombiano · 2025</span>
+                        <span class="badge">Culminado</span>
                     </div>
-                    <div>
-                        <h3>Frontend</h3>
-                        <ul>
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>React</li>
-                            <li>TypeScript</li>
-                        </ul>
+                    <div class="cert-card">
+                        <strong>Bootcamp Arquitectura en la Nube</strong>
+                        <span>Bogotá Institute of Technology (BIT)</span>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <section id="educacion" aria-labelledby="edu-title">
-            <div class="wrap">
-                <h2 id="edu-title">Educación</h2>
-                <div class="split">
-                    <div>
-                        <h3>Estudios</h3>
-                        <ul class="edu-list">
-                            <li>
-                                <strong>Ingeniería de Software</strong>
-                                <span>Politécnico Grancolombiano, 2023 — 2026</span>
-                            </li>
-                            <li>
-                                <strong>Inglés</strong>
-                                <span>Universidad Nacional de Colombia, en curso</span>
-                            </li>
-                            <li>
-                                <strong>Análisis y Desarrollo de Sistemas de Información</strong>
-                                <span>SENA, 2020 — 2022</span>
-                            </li>
-                            <li>
-                                <strong>Diplomado en Ciencias de la Computación</strong>
-                                <span>Politécnico Grancolombiano</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3>Certificaciones</h3>
-                        <ul class="edu-list">
-                            <li>
-                                <strong>PCEP — Programming Essentials in Python</strong>
-                                <span>Python Institute</span>
-                            </li>
-                            <li>
-                                <strong>Bootcamp Arquitectura en la Nube</strong>
-                                <span>Bogotá Institute of Technology (BIT)</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section id="contacto" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+        <h2 id="contact-title">Contacto</h2>
+        <div class="contact-block">
+            <p class="lead">¿Proyecto o vacante? Escríbeme.</p>
+            <div class="mail-row">
+                <a class="mail-link" href="mailto:j.guillen.0612@gmail.com">j.guillen.0612@gmail.com</a>
+                <button class="copy-btn" type="button" id="copy-email" aria-label="Copiar dirección de correo">Copiar correo</button>
+                <span class="copy-confirm" id="copy-confirm" aria-live="polite" aria-atomic="true"></span>
             </div>
-        </section>
+            <ul class="contact-links">
+                <li><a href="tel:+573124541612">(+57) 312 454 1612</a></li>
+                <li><a href="https://www.linkedin.com/in/jeanpaul-qg/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://github.com/Jean-Paul-12" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="/components/cv/cv-jean-paul-quitian-es.pdf" download="Jean-Paul-Quitian-CV-ES.pdf" type="application/pdf">Descargar CV</a></li>
+            </ul>
+        </div>
+    </div>
+</section>
 
-        <section id="contacto" class="contact" aria-labelledby="contact-title">
-            <div class="wrap">
-                <h2 id="contact-title">Contacto</h2>
-                <p class="lead prose">¿Proyecto o vacante? Escríbeme.</p>
-                <a class="mail" href="mailto:j.guillen.0612@gmail.com">j.guillen.0612@gmail.com</a>
-                <ul class="contact-links">
-                    <li><a href="tel:+573124541612">(+57) 312 454 1612</a></li>
-                    <li><a href="https://www.linkedin.com/in/jean-paul-12qg/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                    <li><a href="https://github.com/Jean-Paul-12" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    <li><a href="/components/cv/cv-jean-paul-quitian-es.pdf" download="Jean-Paul-Quitian-CV-ES.pdf" type="application/pdf">Descargar CV</a></li>
-                </ul>
-            </div>
-        </section>
-    </main>
+</main>
 
-    <footer class="site-footer">
-        <p>Jean Paul Quitian, ingeniero de software. <a href="https://jeanp-quitian.vercel.app/">jeanp-quitian.vercel.app</a></p>
-    </footer>
-    <script src="/scripts/main.js"></script>
+<footer class="site-footer">
+    <p>Jean Paul Quitian, ingeniero de software. <a href="https://jeanp-quitian.vercel.app/">jeanp-quitian.vercel.app</a></p>
+</footer>
+
+<script src="/scripts/main.js"></script>
+<script>
+(function () {
+    var btn     = document.getElementById('copy-email');
+    var confirm = document.getElementById('copy-confirm');
+    if (!btn || !confirm) return;
+    btn.addEventListener('click', function () {
+        navigator.clipboard.writeText('j.guillen.0612@gmail.com').then(function () {
+            confirm.textContent = '¡Copiado!';
+            setTimeout(function () { confirm.textContent = ''; }, 2000);
+        }).catch(function () {
+            confirm.textContent = 'No se pudo copiar.';
+            setTimeout(function () { confirm.textContent = ''; }, 2000);
+        });
+    });
+})();
+</script>
 </body>
-
 </html>
