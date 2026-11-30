@@ -3,5 +3,32 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/components/cv/CV%20Jean%20Paul%20Quitian.pdf",
+      "destination": "/components/cv/cv-jean-paul-quitian-es.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/components/cv/CV Jean Paul Quitian.pdf",
+      "destination": "/components/cv/cv-jean-paul-quitian-es.pdf",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/components/cv/(.*)\\.pdf",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        }
+      ]
+    }
+  ]
 }
