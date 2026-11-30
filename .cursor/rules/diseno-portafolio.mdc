@@ -1,0 +1,98 @@
+---
+description: Reglas de diseño del portafolio de Jean Paul Quitian. Aplica al modificar index.html, en/index.html, styles/style.css y scripts/main.js.
+globs:
+  - "index.html"
+  - "en/index.html"
+  - "styles/style.css"
+  - "scripts/main.js"
+alwaysApply: false
+---
+
+# Reglas de diseño — portafolio Jean Paul Quitian
+
+## Stack y restricciones
+- Sitio estático HTML/CSS/JS sin frameworks ni bundler.
+- **No agregar dependencias** al sitio. Iconos: SVG inline locales. Capturas: archivos locales.
+- Tipografías vía Google Fonts (preconnect): Familjen Grotesk (títulos), IBM Plex Sans (cuerpo), IBM Plex Mono (SOLO dentro de `.session`).
+
+## Tokens de color
+```
+--tinta       #12203A  (claro) / #E8EEF6  (oscuro)   — texto principal, títulos
+--niebla      #EDF1F6  (claro) / #0C1424  (oscuro)   — fondo de página
+--superficie  #F9FBFD  (claro) / #13203A  (oscuro)   — bloques elevados
+--cobalto     #2A4BD7  (claro) / #7C95FF  (oscuro)   — enlaces, botón principal
+--pizarra     #5B6B82  (claro) / #97A6BC  (oscuro)   — texto secundario
+--linea       #D3DBE6  (claro) / #24324D  (oscuro)   — bordes y separadores
+--girasol     #F2B134                                 — punto del logo e indicadores activos ÚNICAMENTE
+```
+El amarillo (`--girasol`) es acento cálido exclusivo. Prohibido usarlo en texto corrido.
+
+## Escala de espaciado (base 4 px)
+```
+--s-1: 0.25rem   /* 4px  */
+--s-2: 0.5rem    /* 8px  */
+--s-3: 0.75rem   /* 12px */
+--s-4: 1rem      /* 16px */
+--s-5: 1.5rem    /* 24px */
+--s-6: 2rem      /* 32px */
+--s-7: 3rem      /* 48px */
+--s-8: 4rem      /* 64px */
+--s-9: 6rem      /* 96px */
+```
+Separación vertical entre secciones: `clamp(3.5rem, 7vw, 5.5rem)` — prohibido superar 110 px de vacío.
+
+## Tres niveles de superficie
+1. **Fondo**: `background: var(--niebla)` — sin borde.
+2. **Bloque**: `background: var(--superficie)`, `border: 1px solid var(--linea)`, `border-radius: 16px`.
+3. **Bloque destacado**: igual que el bloque + `border-color: color-mix(in srgb, var(--cobalto) 35%, transparent)` + `box-shadow: 0 0 24px color-mix(in srgb, var(--cobalto) 10%, transparent)`.
+
+## Radios por jerarquía
+- Bloques grandes: `16px`
+- Chips: `8px`
+- Badges / pills: `999px`
+- Botones: `4px`
+- Terminal: `2px 14px 2px 2px`
+
+## Tipografía
+- h1: `clamp(2.75rem, 7vw, 5.5rem)`, `letter-spacing: -0.02em`, `line-height: 1.02`
+- h2: `clamp(1.75rem, 3vw, 2.5rem)`, `letter-spacing: -0.02em`
+- Cuerpo: `1.0625rem`, `line-height: 1.65`
+- Ancho de lectura máximo: `68ch`
+- Alineación: izquierda en todo el contenido.
+
+## Reglas de diseño
+- Sin degradados decorativos (permitido: retícula de puntos al 4–6% en el hero y halo radial `--cobalto` al ~12% detrás de la terminal).
+- Sin barras de nivel ni métricas inventadas.
+- Sin numeración `01–06` en secciones.
+- Sin chips de colores (todos los chips usan `--superficie` + `--linea`).
+- El cursor de la terminal parpadea solo en la animación inicial (una vez). `prefers-reduced-motion` respetado.
+- Foco visible: `outline: 2px solid var(--cobalto)`, `outline-offset: 3px`.
+- Contraste mínimo WCAG AA en todo el texto.
+
+## Estructura de archivos relevantes
+```
+Portfolio/
+├── index.html              # ES (raíz)
+├── en/index.html           # EN
+├── styles/style.css        # Único CSS
+├── scripts/main.js         # Único JS del sitio
+├── components/
+│   ├── img/
+│   │   ├── logo-mark.svg   # Logo inline en el header
+│   │   ├── favicon.svg
+│   │   ├── tech/           # Iconos SVG de tecnologías (Simple Icons)
+│   │   └── projects/       # Capturas .webp de los proyectos
+│   └── cv/
+│       ├── cv-jean-paul-quitian-es.pdf
+│       └── cv-jean-paul-quitian-en.pdf
+└── .cursor/rules/diseno-portafolio.mdc  # Este archivo
+```
+
+## Accesibilidad
+- `lang` correcto en cada página (`es` / `en`).
+- Un solo `h1` por página.
+- Jerarquía de títulos correcta (h1 → h2 → h3).
+- `aria-labelledby` en cada `<section>`.
+- `alt` en todas las imágenes con `width`/`height` definidos.
+- Navegación completa por teclado.
+- Sin scroll horizontal desde 320 px.

@@ -42,7 +42,7 @@ Desarrollador backend en Python con experiencia en integraciones OpenAI, APIs RE
 
 - **Email:** j.guillen.0612@gmail.com
 - **Teléfono:** (+57) 312 454 1612
-- **LinkedIn:** [jean-paul-12qg](https://www.linkedin.com/in/jean-paul-12qg/)
+- **LinkedIn:** [jeanpaul-qg](https://www.linkedin.com/in/jeanpaul-qg/)
 - **GitHub:** [Jean-Paul-12](https://github.com/Jean-Paul-12)
 
 ## Ejecutar localmente
