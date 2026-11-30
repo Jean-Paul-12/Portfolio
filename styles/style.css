@@ -678,16 +678,36 @@ main section {
 .chip {
     display: inline-flex;
     align-items: center;
-    gap: var(--s-1);
-    padding: 2px var(--s-3);
+    gap: 5px;
+    padding: 3px 10px;
     background: var(--superficie);
     border: 1px solid var(--linea);
     border-radius: var(--r-chip);
     font-size: 0.8rem;
-    color: var(--tinta);
+    color: var(--pizarra);
     white-space: nowrap;
+    transition: color 150ms ease, border-color 150ms ease;
+}
+.chip:hover {
+    color: var(--tinta);
+    border-color: var(--cobalto);
 }
 .chip svg { width: 0.9em; height: 0.9em; flex: none; }
+
+/* Icon inside chip — CSS mask for currentColor */
+.chip-icon {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    background-color: currentColor;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    -webkit-mask-position: center;
+}
 
 /* =========================================================
    PROYECTOS
@@ -793,58 +813,165 @@ main section {
 }
 
 /* =========================================================
-   HABILIDADES — bento
+   HABILIDADES — grid 12 columnas
    ========================================================= */
 .skills-bento {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: auto auto;
-    grid-template-areas:
-        "ai  ai  be  cloud"
-        "ai  ai  devops  fe";
-    gap: var(--s-4);
+    grid-template-columns: repeat(12, 1fr);
+    gap: 20px;
+    align-items: stretch;
     margin-top: var(--s-6);
 }
 
+/* Base card */
 .skill-block {
+    display: flex;
+    flex-direction: column;
     background: var(--superficie);
     border: 1px solid var(--linea);
-    border-radius: var(--r-block);
-    padding: var(--s-5);
+    border-radius: 16px;
+    padding: 24px 28px;
 }
-.skill-block--large { grid-area: ai; }
-.skill-block--be    { grid-area: be; }
-.skill-block--cloud { grid-area: cloud; }
-.skill-block--devops{ grid-area: devops; }
-.skill-block--fe    { grid-area: fe; }
 
-.skill-block h3 {
-    font-size: 1rem;
-    margin-bottom: var(--s-4);
-    padding-bottom: var(--s-3);
+/* Posicionamiento en la cuadrícula — filas explícitas */
+.skill-block--large  { grid-column: 1 / 8;  grid-row: 1; }
+.skill-block--be     { grid-column: 8 / 13; grid-row: 1; }
+.skill-block--cloud  { grid-column: 1 / 13; grid-row: 2; }
+.skill-block--devops { grid-column: 1 / 7;  grid-row: 3; }
+.skill-block--fe     { grid-column: 7 / 13; grid-row: 3; }
+
+/* AI card — destacada */
+.skill-block--large {
+    border-color: color-mix(in srgb, var(--cobalto) 35%, transparent);
+    box-shadow: 0 0 40px color-mix(in srgb, var(--cobalto) 10%, transparent);
+    position: relative;
+    overflow: hidden;
+}
+.skill-block--large::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    left: -80px;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, color-mix(in srgb, var(--cobalto) 14%, transparent) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+/* Cloud — layout interno en dos columnas */
+.cloud-columns {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 0 var(--s-6);
+    align-items: start;
+    flex: 1;
+}
+.cloud-divider {
+    background: var(--linea);
+    align-self: stretch;
+}
+.cloud-col { }  /* columna individual dentro de Cloud */
+
+/* Card header */
+.skill-block__header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s-3);
+    margin-bottom: var(--s-5);
+    padding-bottom: var(--s-4);
     border-bottom: 1px solid var(--linea);
+    position: relative;
+}
+.skill-icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: color-mix(in srgb, var(--cobalto) 12%, transparent);
+    border-radius: 10px;
+}
+.skill-icon-wrap svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: var(--cobalto);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.skill-block__header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.skill-block__header h3 {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: var(--tinta);
+    margin: 0;
+    letter-spacing: -0.01em;
+    padding: 0;
+    border: none;
+}
+.skill-desc {
+    font-size: 0.775rem;
+    color: var(--pizarra);
+    line-height: 1.4;
+    margin: 0;
 }
 
-.skill-block--large h3 { font-size: 1.1rem; }
+/* AI subgroups */
+.ai-subgroup {
+    margin-bottom: var(--s-4);
+    position: relative;
+}
+.ai-subgroup:last-child { margin-bottom: 0; }
+.ai-subgroup__label {
+    display: block;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--pizarra);
+    margin-bottom: var(--s-2);
+    opacity: 0.65;
+}
 
+/* Chip cloud */
 .chip-cloud {
     display: flex;
     flex-wrap: wrap;
     gap: var(--s-2);
 }
 
-.cloud-platform { margin-top: var(--s-4); }
-.cloud-platform strong {
-    display: block;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--tinta);
+/* Muted chips (cloud services) */
+.chip--muted {
+    font-size: 0.75rem;
+    padding: 3px 9px;
+    opacity: 0.72;
+}
+.chip--muted:hover { opacity: 1; }
+
+/* Cloud providers */
+.cloud-provider { margin-bottom: var(--s-4); }
+.cloud-provider:last-child { margin-bottom: 0; }
+.cloud-provider__label {
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
     margin-bottom: var(--s-2);
 }
-.cloud-services {
-    font-size: 0.8rem;
+.cloud-provider__label .chip-icon {
+    width: 16px;
+    height: 16px;
     color: var(--pizarra);
-    line-height: 1.6;
+}
+.cloud-provider__label strong {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--tinta);
 }
 
 /* =========================================================
@@ -1028,18 +1155,40 @@ main section {
     }
     .case--flip .case__body { order: 0; }
 
+    /* tablet: IA full / BE full / Cloud full / DevOps+FE mitad */
     .skills-bento {
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-            "ai   ai"
-            "be   cloud"
-            "devops fe";
+        grid-template-columns: repeat(2, 1fr);
     }
+    .skill-block--large  { grid-column: 1 / 3; grid-row: auto; }
+    .skill-block--be     { grid-column: 1 / 3; grid-row: auto; }
+    .skill-block--cloud  { grid-column: 1 / 3; grid-row: auto; }
+    .skill-block--devops { grid-column: 1 / 2; grid-row: auto; }
+    .skill-block--fe     { grid-column: 2 / 3; grid-row: auto; }
+    /* Cloud: stack vertical en tablet */
+    .cloud-columns {
+        grid-template-columns: 1fr;
+        gap: var(--s-4) 0;
+    }
+    .cloud-divider { height: 1px; width: 100%; }
 
     .edu-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 720px) {
+    /* móvil: todo 1 columna, filas auto */
+    .skills-bento {
+        grid-template-columns: 1fr;
+    }
+    .skill-block--large,
+    .skill-block--be,
+    .skill-block--cloud,
+    .skill-block--devops,
+    .skill-block--fe { grid-column: 1 / 2; grid-row: auto; }
+    .cloud-columns {
+        grid-template-columns: 1fr;
+        gap: var(--s-4) 0;
+    }
+    .cloud-divider { height: 1px; width: 100%; }
     .nav-toggle { display: inline-flex; }
     .nav {
         display: none;
@@ -1061,15 +1210,6 @@ main section {
 }
 
 @media (max-width: 480px) {
-    .skills-bento {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "ai"
-            "be"
-            "cloud"
-            "devops"
-            "fe";
-    }
     .brand { font-size: 0.9rem; }
     .site-header__bar { gap: var(--s-3); }
 }

@@ -12,13 +12,13 @@ Desarrollador backend en Python con experiencia en integraciones OpenAI, APIs RE
 
 ## Vista previa
 
-![Jean Paul Quitian — Portafolio](components/img/profile.jpg)
+![Jean Paul Quitian — Portafolio (tarjeta OG)](components/img/og-image-es.png)
 
 ## Secciones del sitio
 
 | Sección | Descripción |
 |---------|-------------|
-| **Inicio** | Presentación, foto profesional y enlaces rápidos |
+| **Inicio** | Presentación, terminal hero y enlaces rápidos |
 | **Sobre mí** | Resumen profesional e idiomas |
 | **Experiencia** | GeoPark, Periferia IT Group (Python & DevOps) |
 | **Proyectos** | Automatización IA, APIs Django, CI/CD DevSecOps |

@@ -78,8 +78,7 @@ Portfolio/
 ├── scripts/main.js         # Único JS del sitio
 ├── components/
 │   ├── img/
-│   │   ├── logo-mark.svg   # Logo inline en el header
-│   │   ├── favicon.svg
+│   │   ├── favicon.svg     # Favicon (logo del header va inline en HTML)
 │   │   ├── tech/           # Iconos SVG de tecnologías (Simple Icons)
 │   │   └── projects/       # Capturas .webp de los proyectos
 │   └── cv/
